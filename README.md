@@ -9,7 +9,7 @@ The page is designed as a printed tavern gig poster: brick red stock, brand yell
 ## Sections
 
 - Hero: "Live! Loud! Local!" and the stacked logo
-- Catch Us Live: upcoming gigs, each with its poster, date, venue, and a ticket link where there is one
+- Catch Us Live: upcoming gigs, each with its poster, date, venue, and a ticket link where there is one. Shown only while gigs are booked; the `.show*` styles stay in `css/style.css` for when it comes back
 - Holiday greeting and the single "Christmas Dead Mouse", over an animated winter scene
 - New singles: "World Events", "One Time", and "Rock and Roll Resurrection"
 - The album "ingrid", with the full tracklist
